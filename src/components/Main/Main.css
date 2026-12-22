@@ -1,0 +1,77 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        var(--color-bg-glow) 50%,
+        var(--color-bg) 70%
+    );
+}
+
+.hero__principal {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+
+.hero__name {
+    font-size: clamp(2.2rem, 8vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-text);
+}
+
+.hero__name span{
+    color: var(--color-primary);
+}
+
+.hero__rol{
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    font-weight: 400;
+    color: var(--color-text);
+}
+
+.text-primary {
+    font-weight: 700;
+    margin-left: 0.5rem;
+    color: var(--color-primary);
+}
+
+.hero__descripcion {
+    max-width: 560px;
+    font-size: var(--fs-small);
+    margin-bottom: 1rem;
+    color: var(--color-text-muted);
+}
+
+.hero__descripcion strong {
+    font-weight: 700;
+}
+
+.hero .btn--contactame {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    border-radius: 10px;
+    width: auto;
+    margin: 0;
+}
+
+.hero .btn--contactame:hover {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    text-transform: none;
+}
+
+@media (width >= 768px) {
+    .navbar__container .btn {
+        width: auto;
+        margin: 0;
+        padding: 0.75rem 1.75rem;
+    }
+}

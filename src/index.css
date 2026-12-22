@@ -1,0 +1,44 @@
+:root {
+    /* Colores */
+    --color-primary: #C6FF34;
+    --color-text-muted: #A1A1AA;
+    --color-bg: #0A0A0A;
+    --color-accent: #7C3AED;
+    --color-bg-glow: #1A1030;
+    --color-text: #FFFFFF;
+
+    --font-main: 'Inter', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: var(--fs-base);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.btn {
+    display: inline-block;
+    font-family: var(--font-main);
+    font-size: var(--fs-small);
+    font-weight: 600;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius);
+    border: 2px solid var(--color-primary);
+}

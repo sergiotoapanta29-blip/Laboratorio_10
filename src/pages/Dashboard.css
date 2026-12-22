@@ -1,0 +1,30 @@
+.dashboard {
+    min-height: 100vh;
+    padding: 1.5rem;
+    color: var(--color-text);
+}
+
+.dashboard__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+}
+
+.dashboard__cards {
+    display: grid;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.dashboard__cards article {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: var(--color-bg-glow);
+    text-align: center;
+}
+
+.dashboard__cards p {
+    font-size: 2rem;
+    color: var(--color-primary);
+}
